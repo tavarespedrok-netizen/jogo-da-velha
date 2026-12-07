@@ -7,3 +7,10 @@ Feel free to contribute with improvements and features. Your PRs will be evaluat
 
 Cheers!  
 Gabriel & Vanessa
+
+
+
+
+Alterações feita pelo Pedro Tavares.
+
+Adicionando a .game  e  new symbols

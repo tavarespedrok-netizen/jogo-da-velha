@@ -4,7 +4,10 @@ const tic_tac_toe = {
     // ATTRIBUTES
     board: ['','','','','','','','',''],
     symbols: {
-                options: ['O','X'],
+                options: [
+                    '<img src="Imagens/O.webp" alt="Jogador O">',
+                    '<img src="Imagens/X.webp" alt="Jogador X">'
+                ],
                 turn_index: 0,
                 change(){
                     this.turn_index = ( this.turn_index === 0 ? 1:0 );
